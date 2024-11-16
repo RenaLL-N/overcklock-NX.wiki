@@ -3,4 +3,4 @@
 2. [Розгін GPU(процесора)]()  
 3. [Розгін RAM(процесора)]()  
 
-#[Розгін CPU(процесора)](github.com/RenaLL-N/overcklock-NX/wiki/Home/_edit/#Розгін-CPU(процесора))  
+#[Розгін CPU(процесора)](github.com/RenaLL-N/overcklock-NX/wiki/Home#Розгін-CPU(процесора))  
